@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header> 
+    <h1>  Music For Da Soul </h1>
+        <nav class="navbar"> 
+             <ul> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lineup.html">Lineup</a></li>
+                <li><a href="Schedule.html">Schedule</a></li>
+    `           <li><a href="Tickets.html">Tickets</a></li>
+            </ul>
+        </nav>
+</header>
+    <main>
+        <section> 
+            <h2> Festival Schedule </h2> 
+            <div class="schedule-wrap"> <!-- This wrap groups the table and radio buttons which allows the CSS sibling selctor to detect when a button is clicked on-->
+                <!--All the 3 buttons for filtering below share the same name,
+                which is good as it only allows 1 to be selected at a time-->
+                <input type="radio" name="day" id="Day1">
+                <label for="Day1"> Day 1 </label>
+
+                <input type="radio" name="day" id="Day2">
+                <label for="Day2"> Day 2 </label>
+
+                <input type="radio" name="day" id="showAll" checked>
+                <label for="showAll"> View All </label>
+            
+                <!-- This is the schedule table and the rows are labelled day
+                1 or day2 so CSS can hide and show them ehen needed-->
+                <table class="table-fitting"> 
+                    <thead>
+                        <tr>
+                            <th>Artist Name</th> 
+                            <th>Time Slot </th> 
+                            <th>Stage Name </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="day1"> <!-- These are day ones events -->
+                            <td>Madison Ryan Ward</td>
+                            <td>18:00-20:00</td>
+                            <td>Main stage</td>
+                        </tr>
+                        <tr class="day1">
+                            <td>Lee Vasi</td>
+                            <td>20:00-21:00</td>
+                            <td>Rubies stage</td>
+                        </tr>
+                        <tr class="day1">
+                            <td>Mark Barlow</td>
+                            <td>21:00-23:00</td>
+                            <td>Main stage</td>
+                        </tr>
+                        <tr class="day2"> <!-- These are day 2 events -->
+                            <td>Emma Nissen</td>
+                            <td>18:00-19:00</td>
+                            <td>Soul stage</td>
+                        </tr>
+                        <tr class="day2">
+                            <td>Alia Lara</td>
+                            <td>19:00-21:00</td>
+                            <td>Main stage</td>
+                        </tr>
+                        <tr class="day2">
+                            <td>Victory Boyd</td>
+                            <td>21:00-23:00</td>
+                            <td>Rubies stage</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p> ©Music For Da Soul 2025. All rights reserved. </p>
+
+    </footer>
+</body>
+</html>

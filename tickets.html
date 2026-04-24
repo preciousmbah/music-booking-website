@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css"> <!-- This links the tickets page to the external stylesheet which controls the pages design-->
+    <script src="script.js" defer></script> <!-- This links the tickets page to the javascipt file which validates the page an densure that it is interactive -->
+<body>
+<header> 
+        <h1>  Music For Da Soul </h1>
+        <nav class="navbar"> 
+            <ul> 
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lineup.html">Lineup</a></li>
+                <li><a href="Schedule.html">Schedule</a></li>
+    `           <li><a href="Tickets.html">Tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2> Booking Site</h2> <!-- This shows the heading of the booking page-->
+            <form id="ticket-form" method="get"> <!-- This form is the main form which collects all the booking information -->
+
+                <div  class="form-group"> <!-- This part collects the user's full name -->
+                    <label for="full-name"> Full Name: </label>
+                    <input type="text" id="full-name" name="full-name" placeholder="John Smith" required>  
+                </div>   
+
+                <div class="form-group"> <!-- This part collects the user's  email address, so a copy of the ticket can be sent to them -->
+                    <label for="email"> Email Adress: </label>
+                    <input type="email" id="email" name="email" placeholder="johnsmith@gmail.com" required>  
+                </div> 
+
+                <div class="form-group"> <!-- This part collects the user's phone number, for any emergency -->
+                    <label for="phone"> Phone Number: </label>
+                    <input type="tel" id="phone" name="phone" placeholder="7394097865" required>  
+                </div> 
+
+                <div class="form-group"> <!-- This part allows the user to select the number of tickets they would like to purchase between 1 and 20-->
+                    <label for="ticket-number"> Ticket Number: </label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="20" required>  
+                </div> 
+                <div class="form-group"> <!-- The radio button allows the user to only chose one type of ticket -->
+                    <p> Ticket Type:</p>
+                    <label>
+                        <input type="radio" id="general-admission" name="ticket-type" value="general-admission">
+                        General Admission
+                    </label>
+                    <label>
+                    <input type="radio" id="VIP" name="ticket-type" value="vip">
+                    VIP
+                    </label>
+
+                    <label>
+                    <input type="radio" id="Premium" name="ticket-type"  value="Premium">
+                    Premium
+                    </label>
+            </div> 
+
+            <div class="form-group"> <!-- The label create a drop down so the user can only chose one payment option -->
+                <label for="payment"> Payment Methods:</label>
+                <select id="payment" name="payment" required>
+                    <option value="Credit Card"> Credit Card</option>
+                    <option value="Debit Card"> Debit Card </option>
+                    <option value="PayPal"> Paypal </option>
+                </select> 
+            </div> 
+            <div class="form-group">
+                <label for="special-requirements"> Special Requirements: </label>
+                    <input type="text" id="special-requirements" name="specialrequirements" placeholder="Yes/no" required>  
+            </div>  
+            <div class="terms-and-conditions">
+            <p>Please confirm that you fully agree and understand the festival's Terms and conditions before booking </p>
+            <div class="check-box"> <!-- This part ensures the the usersticks the box otherwise the form won't submit -->
+                <label>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    I agree to the Terms and Conditions
+                </label>
+            </div>
+            <div class="form-group">
+                <button type="submit">Submit</button> 
+                <button type="reset">Reset</button>
+            </div> 
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p> ©Music For Da Soul 2025. All rights reserved. </p>
+    </footer>
+</body>
+</html>
